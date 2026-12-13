@@ -1,0 +1,300 @@
+{
+  "masterVersion": 1,
+  "title": "OVIA homepage language switch, Capture Proof master",
+  "recording": {
+    "path": "recording.webm",
+    "platform": "linux",
+    "dimensions": {
+      "width": 1280,
+      "height": 800
+    },
+    "events": [
+      {
+        "type": "move",
+        "source_ms": 3633,
+        "position": {
+          "x": 1179.5,
+          "y": 29
+        }
+      },
+      {
+        "type": "click",
+        "source_ms": 3633,
+        "position": {
+          "x": 1179,
+          "y": 29
+        },
+        "button": "left"
+      },
+      {
+        "type": "move",
+        "source_ms": 5551,
+        "position": {
+          "x": 400,
+          "y": 600
+        }
+      },
+      {
+        "type": "click",
+        "source_ms": 5551,
+        "position": {
+          "x": 400,
+          "y": 600
+        },
+        "button": "left"
+      },
+      {
+        "type": "move",
+        "source_ms": 7339,
+        "position": {
+          "x": 809.43,
+          "y": 33
+        }
+      },
+      {
+        "type": "click",
+        "source_ms": 7339,
+        "position": {
+          "x": 809,
+          "y": 33
+        },
+        "button": "left"
+      },
+      {
+        "type": "move",
+        "source_ms": 8820,
+        "position": {
+          "x": 392,
+          "y": 378.56
+        }
+      },
+      {
+        "type": "click",
+        "source_ms": 8821,
+        "position": {
+          "x": 392,
+          "y": 378
+        },
+        "button": "left"
+      },
+      {
+        "type": "typing",
+        "source_ms": 8845,
+        "display": {
+          "mode": "protected"
+        }
+      },
+      {
+        "type": "move",
+        "source_ms": 9458,
+        "position": {
+          "x": 392,
+          "y": 480.07
+        }
+      },
+      {
+        "type": "click",
+        "source_ms": 9461,
+        "position": {
+          "x": 392,
+          "y": 480
+        },
+        "button": "left"
+      }
+    ]
+  },
+  "edit": {
+    "clips": [
+      {
+        "start_ms": 0,
+        "end_ms": 12733,
+        "speed": 1
+      }
+    ],
+    "cover": {
+      "at_ms": 12633
+    },
+    "camera": [
+      {
+        "at_ms": 0,
+        "center": {
+          "x": 640,
+          "y": 400
+        },
+        "zoom": 1
+      },
+      {
+        "at_ms": 3200,
+        "center": {
+          "x": 1150,
+          "y": 130
+        },
+        "zoom": 1.9
+      },
+      {
+        "at_ms": 5900,
+        "center": {
+          "x": 640,
+          "y": 400
+        },
+        "zoom": 1
+      },
+      {
+        "at_ms": 8500,
+        "center": {
+          "x": 392,
+          "y": 430
+        },
+        "zoom": 1.5
+      },
+      {
+        "at_ms": 12300,
+        "center": {
+          "x": 640,
+          "y": 400
+        },
+        "zoom": 1
+      }
+    ],
+    "highlights": [
+      {
+        "start_ms": 3400,
+        "end_ms": 5600,
+        "rect": {
+          "x": 1105,
+          "y": 9,
+          "width": 149,
+          "height": 40
+        }
+      },
+      {
+        "start_ms": 8750,
+        "end_ms": 12000,
+        "rect": {
+          "x": 18,
+          "y": 448,
+          "width": 748,
+          "height": 63
+        }
+      }
+    ],
+    "redactions": [
+      {
+        "start_ms": 8800,
+        "end_ms": 12733,
+        "rect": {
+          "x": 18,
+          "y": 347,
+          "width": 748,
+          "height": 67
+        }
+      },
+      {
+        "start_ms": 9400,
+        "end_ms": 12733,
+        "rect": {
+          "x": 18,
+          "y": 448,
+          "width": 748,
+          "height": 63
+        }
+      }
+    ],
+    "audio": null,
+    "style": {
+      "accent": "#4a8fff",
+      "camera_response_ms": 520
+    }
+  },
+  "captions": [
+    {
+      "start_ms": 200,
+      "end_ms": 3400,
+      "text": {
+        "en": "The OVIA homepage opens in English.",
+        "fr": "La page d'accueil OVIA s'ouvre en anglais.",
+        "es": "La pagina principal de OVIA se abre en ingles."
+      }
+    },
+    {
+      "start_ms": 3500,
+      "end_ms": 5800,
+      "text": {
+        "en": "Select Francais in the language picker.",
+        "fr": "Choisir Francais dans le selecteur de langue.",
+        "es": "Elegir frances en el selector de idioma."
+      }
+    },
+    {
+      "start_ms": 5900,
+      "end_ms": 7200,
+      "text": {
+        "en": "Every line on the page switches to French.",
+        "fr": "Chaque ligne de la page passe en francais.",
+        "es": "Cada linea de la pagina pasa a frances."
+      }
+    },
+    {
+      "start_ms": 7400,
+      "end_ms": 8700,
+      "text": {
+        "en": "Open the contact view and type test data.",
+        "fr": "Ouvrir la vue contact et saisir les donnees test.",
+        "es": "Abrir la vista de contacto y escribir datos de prueba."
+      }
+    },
+    {
+      "start_ms": 9500,
+      "end_ms": 12700,
+      "text": {
+        "en": "Typed data stays masked in the final edit.",
+        "fr": "Les donnees saisies restent masquees au montage.",
+        "es": "Los datos escritos quedan enmascarados en el montaje."
+      }
+    }
+  ],
+  "masks": {
+    "required": [
+      {
+        "name": "name field",
+        "rect": {
+          "x": 18,
+          "y": 347,
+          "width": 748,
+          "height": 67
+        },
+        "from_ms": 8800,
+        "to_ms": 12733
+      },
+      {
+        "name": "email field",
+        "rect": {
+          "x": 18,
+          "y": 448,
+          "width": 748,
+          "height": 63
+        },
+        "from_ms": 9400,
+        "to_ms": 12733
+      }
+    ]
+  },
+  "approval": {
+    "required": true,
+    "covers": [
+      "exact file",
+      "exact destination"
+    ],
+    "record": [
+      "file name",
+      "destination",
+      "approver",
+      "date"
+    ]
+  },
+  "render": {
+    "width": 1280,
+    "height": 800,
+    "fps": 30
+  }
+}
